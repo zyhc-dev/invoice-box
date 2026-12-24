@@ -1,4 +1,4 @@
-"""一键生成软件图标、PyInstaller 打包 Windows 单文件 .exe、组装面包多发货压缩包。"""
+"""一键生成软件图标、PyInstaller 打包 Windows 单文件 .exe、组装发布包。"""
 
 from __future__ import annotations
 
@@ -107,7 +107,7 @@ def main() -> int:
     size_mb = exe_path.stat().st_size / (1024 * 1024)
     print(f"[OK] 单文件打包完成: {exe_path} ({size_mb:.1f} MB)")
 
-    # 组装面包多发货 ZIP 压缩包
+    # 组装发布 ZIP 压缩包
     release_dir = ROOT / "release_output"
     staging_dir = release_dir / "票小助_InvoiceBox_v1.0_Win64"
     if staging_dir.exists():

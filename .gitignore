@@ -11,3 +11,10 @@ release_output/
 *.pdf
 *.ofd
 !docs/assets/*
+docs/marketing_materials.md
+docs/assets/video_*check*.png
+docs/assets/cover_mbd_2x1.png
+docs/assets/cover_square_800.png
+scripts/make_demo_video.py
+scripts/make_mbd_2x1_cover.py
+scripts/make_square_cover.py

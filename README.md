@@ -35,7 +35,7 @@
 ### 方式一：开源命令行版（MIT 开源免费，适合有 Python 环境的开发者）
 
 ```bash
-git clone https://github.com/ganhonghuang-cyber/invoice-box.git
+git clone https://github.com/zyhc-dev/invoice-box.git
 cd invoice-box
 pip install -r requirements.txt
 

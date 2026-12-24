@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invoice-box"
+version = "1.0.0"
+description = "纯本地离线 OFD/PDF 数电票电子发票解析、查重、财务 Excel 汇总、规范重命名与 A4 拼版打印工具"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "PyMuPDF>=1.24.0",
+    "openpyxl>=3.1.0",
+    "Pillow>=10.0.0",
+]
+
+[project.optional-dependencies]
+gui = ["PySide6>=6.6.0"]
+
+[project.scripts]
+invoice-box = "invoice_box.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["invoice_box*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

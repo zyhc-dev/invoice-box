@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+.pytest_cache/
+tests/demo_invoices/
+release_output/
+*.xlsx
+*.pdf
+*.ofd
+!docs/assets/*

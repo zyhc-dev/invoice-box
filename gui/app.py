@@ -412,6 +412,26 @@ class InvoiceBoxWindow(QMainWindow):
         self.progress_bar.setFixedWidth(200)
         self.progress_bar.setVisible(False)
         status_bar.addPermanentWidget(self.progress_bar)
+
+        link_style = (
+            "QPushButton { border: none; background: transparent; color: #2563EB; "
+            "font-size: 12px; font-weight: 600; padding: 2px 8px; } "
+            "QPushButton:hover { color: #1D4ED8; text-decoration: underline; }"
+        )
+        btn_site = QPushButton("🌐 更多免费工具与模板(官网) ↗")
+        btn_site.setCursor(Qt.CursorShape.PointingHandCursor)
+        btn_site.setStyleSheet(link_style)
+        btn_site.setToolTip("访问轻效工具箱官网获取更新与全部免费学习/求职模板")
+        btn_site.clicked.connect(lambda: QDesktopServices.openUrl(QUrl("https://zyhc-dev.github.io/")))
+
+        btn_bili = QPushButton("📺 作者 B 站教程 ↗")
+        btn_bili.setCursor(Qt.CursorShape.PointingHandCursor)
+        btn_bili.setStyleSheet(link_style)
+        btn_bili.setToolTip("前往 B 站查看使用视频与新工具上新通知")
+        btn_bili.clicked.connect(lambda: QDesktopServices.openUrl(QUrl("https://space.bilibili.com/357812388")))
+
+        status_bar.addPermanentWidget(btn_site)
+        status_bar.addPermanentWidget(btn_bili)
         status_bar.showMessage("就绪 · 拖入 PDF 或 OFD 电子发票即可开始")
 
     def _create_stat_card(self, title: str, value: str, sub: str, value_obj: str) -> tuple[QFrame, QLabel, QLabel]:
